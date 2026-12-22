@@ -1,42 +1,21 @@
-# Hi there, I'm Werner Ovalle 👋
+# Hi, I'm Werner Ovalle 👋
 
-🌐 **Web Developer** based on building clean, functional, and user-friendly web experiences.
+Senior Full-Stack Engineer based in Guatemala with **7+ years of experience** building enterprise backend systems, APIs, and modern web applications with **.NET, C#, SQL Server, React, and Azure**.
 
----
+> My day-to-day enterprise work lives in private C# / .NET repositories. I use this public GitHub for side projects and exploring new tools and technologies.
 
-### 👀 About Me
-- 🔭 I'm passionate about **Web Development**
-- 🌱 Currently leveling up my skills in **JavaScript Frameworks** (React, Vue, or similar) and **Cloud Computing**
-- 💡 I love turning ideas into interactive, scalable applications
-- 📫 Always open to collaborating on interesting projects
+### Core Stack
+- **Backend & Data:** C#, .NET / ASP.NET Core, Entity Framework Core, SQL Server (T-SQL), Clean Architecture, RabbitMQ
+- **Frontend:** React, TypeScript, Next.js, JavaScript
+- **Cloud & DevOps:** Microsoft Azure (VMs, Functions, Static Web Apps), Docker, Git
+- **Applied AI:** LLM API integrations, Model Context Protocol (MCP), Claude Code (Spec-Driven Development)
 
----
+### Highlights
+- **M.Sc. in Computer Science** (Electronic Banking & Communications) & **B.S. in Systems Engineering**
+- **Claude Platform 101** — [Verify credential](https://academy.claude.com/verify/c8f4f32306a00162769ae7fe0cbaeec5)
+- **Udemy Instructor** — 16,000+ students across software engineering courses
 
-### 🛠️ Tech Stack
-
-**Languages & Frameworks**
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-**Cloud & DevOps**
-
-![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/werner-ovalle)
+### Connect
 [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=netlify&logoColor=white)](https://portfoliowerner.netlify.app/)
-
----
-
-⭐️ From [WernerOvalle](https://github.com/WernerOvalle)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/werner-ovalle)
+[![Udemy](https://img.shields.io/badge/-Udemy-A435F0?style=flat-square&logo=udemy&logoColor=white)](https://www.udemy.com/user/werner-ovalle/)
