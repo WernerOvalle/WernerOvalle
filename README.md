@@ -12,8 +12,8 @@ Senior Full-Stack Engineer based in Guatemala with **7+ years of experience** bu
 
 ### Highlights
 - **M.Sc. in Computer Science** (Electronic Banking & Communications) & **B.S. in Systems Engineering**
-- **Claude Platform 101** — [Verify credential](https://academy.claude.com/verify/c8f4f32306a00162769ae7fe0cbaeec5)
-- **Udemy Instructor** — 16,000+ students across software engineering courses
+- **Udemy Instructor** — 16,000+ students across software engineering courses (5.0 rating)
+- **Cloud & AI Training:** [Develop AI Cloud Solutions on Azure (AI-200T00)](https://learn.microsoft.com/api/achievements/share/en-us/WernerOvalle-5426/3Z9BTSTH?sharingId=1AB1E00336B5B3FE) (Microsoft Official Course) · [Claude Code in Action](https://verify.skilljar.com/c/zzivhd7k6hgy) (Anthropic)
 
 ### Connect
 [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=netlify&logoColor=white)](https://portfoliowerner.netlify.app/)
